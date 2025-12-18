@@ -25,7 +25,7 @@ const Mainpg = () => {
  const[code, setCode] = useState("");
  const[loading, setLoading] = useState(false);
 // The client gets the API key from the environment variable `GEMINI_API_KEY`.
-const ai = new GoogleGenAI({apiKey:"AIzaSyA9uinSmKySP_t68WrwjSBiA3CXrNZ5QYg"});
+const ai = new GoogleGenAI({apiKey:"given gemini api key"});
 async function getResponse() {
   setLoading(true);
   const response = await ai.models.generateContent({
