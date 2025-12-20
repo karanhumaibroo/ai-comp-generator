@@ -34,7 +34,7 @@ const Mainpg = () => {
     return match ? match[1].trim() : response.trim();
   }
 
-  // ⚠️ Note: @google/genai doesn't work in Vite/browser, see previous messages
+  
   const ai = new GoogleGenAI({
     apiKey: "YOUR_API_KEY_HERE", // Replace with your actual API key
   });
